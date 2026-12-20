@@ -8,7 +8,7 @@ import (
 // 1. Sentinel Error
 var ErrEmptyMessage = errors.New("message cannot be empty")
 
-// 2. Interface (the contract)
+// 2. Interface (the contract) 
 type Notifier interface {
 	Send(message string) error
 }
